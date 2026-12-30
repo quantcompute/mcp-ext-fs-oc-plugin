@@ -13,7 +13,7 @@ reconciled on `mcp.status.changed`.
 
 ```jsonc
 {
-  "plugins": ["./opencode-ext-fs-plugin"]
+  "plugins": ["./mcp-ext-fs-oc-plugin"]
 }
 ```
 
@@ -34,6 +34,6 @@ the server's current revision; stat again and retry.
 
 ## Develop
 
-`bun test` runs the E2E test against `../ts-fs-ext/reference/localfs/dist/cli.js`.
+`bun test` runs the E2E test against `../mcp-ext-fs/reference/localfs/dist/cli.js`.
 `bun run typecheck` typechecks the package. The local `link:` dependencies point at the
 `oc` checkout in this repository; a published package would use version ranges instead.

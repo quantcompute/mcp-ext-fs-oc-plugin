@@ -16,8 +16,8 @@ import { plugin } from "../src/plugin"
 
 const it = testEffect(Layer.empty)
 const SESSION = Session.ID.make("ses_mcp_fs_ext")
-const LOCALFS = path.join(import.meta.dir, "../../ts-fs-ext/reference/localfs/dist/cli.js")
-const SFTP = path.join(import.meta.dir, "../../ts-fs-ext/reference/sftp/dist/cli.js")
+const LOCALFS = path.join(import.meta.dir, "../../mcp-ext-fs/reference/localfs/dist/cli.js")
+const SFTP = path.join(import.meta.dir, "../../mcp-ext-fs/reference/sftp/dist/cli.js")
 
 /** The plugin context's MCP domain over the real service; extension setup captures the connected client. */
 const mcpDomain = (mcp: Mcp.Interface): Plugin.Context["mcp"] => ({
