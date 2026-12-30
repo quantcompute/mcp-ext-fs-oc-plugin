@@ -1,0 +1,38 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "@qcomp/opencode-ext-fs-plugin",
+      "dependencies": {
+        "@opencode/plugin": "link:../oc/packages/plugin",
+        "@opencode/schema": "link:../oc/packages/schema",
+        "@standard-schema/spec": "link:../oc/packages/core/node_modules/@standard-schema/spec",
+        "effect": "link:../oc/packages/core/node_modules/effect",
+      },
+      "devDependencies": {
+        "@opencode/core": "link:../oc/packages/core",
+        "@tsconfig/bun": "link:../oc/node_modules/@tsconfig/bun",
+        "@types/bun": "link:../oc/node_modules/@types/bun",
+        "typescript": "link:../oc/node_modules/typescript",
+      },
+    },
+  },
+  "packages": {
+    "@opencode/core": ["@opencode/core@link:../oc/packages/core", {}],
+
+    "@opencode/plugin": ["@opencode/plugin@link:../oc/packages/plugin", {}],
+
+    "@opencode/schema": ["@opencode/schema@link:../oc/packages/schema", {}],
+
+    "@standard-schema/spec": ["@standard-schema/spec@link:../oc/packages/core/node_modules/@standard-schema/spec", {}],
+
+    "@tsconfig/bun": ["@tsconfig/bun@link:../oc/node_modules/@tsconfig/bun", {}],
+
+    "@types/bun": ["@types/bun@link:../oc/node_modules/@types/bun", {}],
+
+    "effect": ["effect@link:../oc/packages/core/node_modules/effect", {}],
+
+    "typescript": ["@typescript/typescript6@link:../oc/node_modules/typescript", { "bin": { "tsc6": "./bin/tsc6" } }],
+  }
+}

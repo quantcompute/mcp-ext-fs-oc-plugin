@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@qcomp/opencode-ext-fs-plugin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bun check --no-script"
+  },
+  "prettier": {
+    "semi": false,
+    "printWidth": 120
+  },
+  "dependencies": {
+    "@opencode/plugin": "link:../oc/packages/plugin",
+    "@opencode/schema": "link:../oc/packages/schema",
+    "@standard-schema/spec": "link:../oc/packages/core/node_modules/@standard-schema/spec",
+    "effect": "link:../oc/packages/core/node_modules/effect"
+  },
+  "devDependencies": {
+    "@opencode/core": "link:../oc/packages/core",
+    "@tsconfig/bun": "link:../oc/node_modules/@tsconfig/bun",
+    "@types/bun": "link:../oc/node_modules/@types/bun",
+    "typescript": "link:../oc/node_modules/typescript"
+  }
+}
