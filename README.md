@@ -34,6 +34,6 @@ the server's current revision; stat again and retry.
 
 ## Develop
 
-`bun test` runs the E2E test against `../ts-fs-ext/packages/localfs/dist/cli.js`.
+`bun test` runs the E2E test against `../ts-fs-ext/reference/localfs/dist/cli.js`.
 `bun run typecheck` typechecks the package. The local `link:` dependencies point at the
 `oc` checkout in this repository; a published package would use version ranges instead.
